@@ -1,0 +1,13 @@
+{
+  "id": "BetterValueMod",
+  "name": "牌组评估辅助Mod",
+  "author": "李更生",
+  "description": "采用端口化思路，分别统计攻击端、防御端、运转端的数据，辅助判断牌组能力",
+  "version": "0.1.0",
+  "min_game_version": "0.107.1",
+  "has_pck": true,
+  "has_dll": true,
+  "dependencies": [],
+  "assemblyPath": "BetterValueMod.dll",
+  "affects_gameplay": true
+}

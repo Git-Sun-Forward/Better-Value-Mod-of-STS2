@@ -1,0 +1,153 @@
+using System.Reflection;
+using Godot;
+using HarmonyLib;
+using MegaCrit.Sts2.Core.Entities.Players;
+using MegaCrit.Sts2.Core.Nodes.Screens;
+
+namespace BetterValueMod.Scripts;
+
+/// <summary>
+/// Harmony 补丁：在牌库查看界面（NDeckViewScreen）注入「评估卡组」按钮与统计面板。
+/// </summary>
+public static class DeckViewScreenPatch
+{
+    private static readonly FieldInfo? PlayerField =
+        AccessTools.Field(typeof(NDeckViewScreen), "_player");
+
+    /// <summary>
+    /// 在 NDeckViewScreen._Ready 之后注入 UI。
+    /// </summary>
+    [HarmonyPatch(typeof(NDeckViewScreen), "_Ready")]
+    public static class ReadyPatch
+    {
+        public static void Postfix(NDeckViewScreen __instance)
+        {
+            try
+            {
+                InjectEvaluationUI(__instance);
+            }
+            catch (System.Exception ex)
+            {
+                GD.PrintErr("[BetterValueMod] 注入评估UI失败: " + ex.Message);
+                GD.PrintErr("[BetterValueMod] 堆栈: " + ex.StackTrace);
+            }
+        }
+    }
+
+    /// <summary>
+    /// 向牌库界面注入评估按钮与面板。
+    /// </summary>
+    private static void InjectEvaluationUI(NDeckViewScreen screen)
+    {
+        Player? player = PlayerField?.GetValue(screen) as Player;
+        if (player == null)
+        {
+            GD.PrintErr("[BetterValueMod] 无法获取 NDeckViewScreen._player 字段。");
+            return;
+        }
+
+        // 创建按钮容器（悬浮在左上角）
+        var buttonContainer = new MarginContainer();
+        buttonContainer.Name = "BetterValueButtonContainer";
+        buttonContainer.AnchorsPreset = (int)Control.LayoutPreset.TopLeft;
+        buttonContainer.Position = new Vector2(20, 20);
+        buttonContainer.AddThemeConstantOverride("margin_left", 8);
+        buttonContainer.AddThemeConstantOverride("margin_right", 8);
+        buttonContainer.AddThemeConstantOverride("margin_top", 8);
+        buttonContainer.AddThemeConstantOverride("margin_bottom", 8);
+
+        var evalButton = new Button();
+        evalButton.Name = "BetterValueEvalButton";
+        evalButton.Text = "📊 评估卡组";
+        evalButton.TooltipText = "点击显示卡组三端评估面板（快捷键 E）";
+        evalButton.AddThemeFontSizeOverride("font_size", 16);
+        evalButton.CustomMinimumSize = new Vector2(160, 44);
+
+        // 面板（默认隐藏）
+        var panel = new DeckEvaluationPanel();
+        panel.Name = "BetterValueEvaluationPanel";
+        panel.Visible = false;
+
+        // 绑定按钮点击事件
+        evalButton.Pressed += () =>
+        {
+            panel.Visible = !panel.Visible;
+            if (panel.Visible)
+            {
+                panel.SetPlayer(player);
+            }
+        };
+
+        buttonContainer.AddChild(evalButton);
+        screen.AddChild(buttonContainer);
+        screen.AddChild(panel);
+
+        // 记录引用以便快捷键处理
+        DeckViewScreenInputHandler.Register(screen, evalButton, panel);
+
+        GD.Print("[BetterValueMod] 评估卡组按钮已注入牌库界面。");
+    }
+}
+
+/// <summary>
+/// 处理牌库界面的快捷键（E 切换面板）。
+/// 通过 Harmony 补丁 _Input 方法实现。
+/// </summary>
+public static class DeckViewScreenInputHandler
+{
+    private static readonly System.Collections.Generic.Dictionary<NDeckViewScreen, (Button button, DeckEvaluationPanel panel)> _entries
+        = new();
+
+    public static void Register(NDeckViewScreen screen, Button button, DeckEvaluationPanel panel)
+    {
+        _entries[screen] = (button, panel);
+    }
+
+    public static void Unregister(NDeckViewScreen screen)
+    {
+        _entries.Remove(screen);
+    }
+
+    /// <summary>
+    /// 处理快捷键 E。
+    /// </summary>
+    [HarmonyPatch(typeof(NDeckViewScreen), "_Input")]
+    public static class InputPatch
+    {
+        public static void Postfix(NDeckViewScreen __instance, InputEvent @event)
+        {
+            if (@event is InputEventKey key && key.Pressed && !key.Echo)
+            {
+                if (key.Keycode == Key.E)
+                {
+                    if (_entries.TryGetValue(__instance, out var entry))
+                    {
+                        entry.panel.Visible = !entry.panel.Visible;
+                        if (entry.panel.Visible)
+                        {
+                            entry.panel.SetPlayer(GetPlayer(__instance));
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    private static Player? GetPlayer(NDeckViewScreen screen)
+    {
+        var field = AccessTools.Field(typeof(NDeckViewScreen), "_player");
+        return field?.GetValue(screen) as Player;
+    }
+}
+
+/// <summary>
+/// 清理钩子：当牌库界面退出时移除引用。
+/// </summary>
+[HarmonyPatch(typeof(NDeckViewScreen), "_ExitTree")]
+public static class DeckViewScreenExitPatch
+{
+    public static void Postfix(NDeckViewScreen __instance)
+    {
+        DeckViewScreenInputHandler.Unregister(__instance);
+    }
+}

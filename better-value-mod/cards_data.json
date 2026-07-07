@@ -1,0 +1,2892 @@
+[
+  {
+    "CardId": "Abrasive",
+    "data": [0,0,0,0,3,0],
+    "upgraded_data": [0,0,0,0,3,0]
+  },
+  {
+    "CardId": "Accelerant",
+    "data": [0,0,0,0,1,0],
+    "upgraded_data": [0,0,0,0,1,0]
+  },
+  {
+    "CardId": "Accuracy",
+    "data": [0,0,0,0,1,0],
+    "upgraded_data": [0,0,0,0,1,0]
+  },
+  {
+    "CardId": "Acrobatics",
+    "data": [0,0,0,0,1,3],
+    "upgraded_data": [0,0,0,0,1,4]
+  },
+  {
+    "CardId": "AdaptiveStrike",
+    "data": [18,0,0,0,2,0],
+    "upgraded_data": [23,0,0,0,2,0]
+  },
+  {
+    "CardId": "Adrenaline",
+    "data": [0,0,0,0,0,2],
+    "upgraded_data": [0,0,0,0,0,2]
+  },
+  {
+    "CardId": "Afterimage",
+    "data": [0,0,0,0,1,0],
+    "upgraded_data": [0,0,0,0,1,0]
+  },
+  {
+    "CardId": "Afterlife",
+    "data": [0,0,0,0,1,0],
+    "upgraded_data": [0,0,0,0,1,0]
+  },
+  {
+    "CardId": "Aggression",
+    "data": [0,0,0,0,1,0],
+    "upgraded_data": [0,0,0,0,1,0]
+  },
+  {
+    "CardId": "Alchemize",
+    "data": [0,0,0,0,1,0],
+    "upgraded_data": [0,0,0,0,0,0]
+  },
+  {
+    "CardId": "Alignment",
+    "data": [0,0,0,0,0,0],
+    "upgraded_data": [0,0,0,0,0,0]
+  },
+  {
+    "CardId": "AllForOne",
+    "data": [10,0,0,0,2,0],
+    "upgraded_data": [14,0,0,0,2,0]
+  },
+  {
+    "CardId": "Anger",
+    "data": [6,0,0,0,0,0],
+    "upgraded_data": [8,0,0,0,0,0]
+  },
+  {
+    "CardId": "Anointed",
+    "data": [0,0,0,0,1,0],
+    "upgraded_data": [0,0,0,0,1,0]
+  },
+  {
+    "CardId": "Anticipate",
+    "data": [0,0,0,0,0,0],
+    "upgraded_data": [0,0,0,0,0,0]
+  },
+  {
+    "CardId": "Apotheosis",
+    "data": [0,0,0,0,2,0],
+    "upgraded_data": [0,0,0,0,1,0]
+  },
+  {
+    "CardId": "Apparition",
+    "data": [0,0,0,0,1,0],
+    "upgraded_data": [0,0,0,0,1,0]
+  },
+  {
+    "CardId": "Armaments",
+    "data": [0,0,5,0,1,0],
+    "upgraded_data": [0,0,5,0,1,0]
+  },
+  {
+    "CardId": "Arsenal",
+    "data": [0,0,0,0,1,0],
+    "upgraded_data": [0,0,0,0,1,0]
+  },
+  {
+    "CardId": "AscendersBane",
+    "data": [0,0,0,0,-1,0],
+    "upgraded_data": [0,0,0,0,-1,0]
+  },
+  {
+    "CardId": "AshenStrike",
+    "data": [3,0,0,0,1,0],
+    "upgraded_data": [4,0,0,0,1,0]
+  },
+  {
+    "CardId": "Assassinate",
+    "data": [10,1,0,0,0,0],
+    "upgraded_data": [13,2,0,0,0,0]
+  },
+  {
+    "CardId": "AstralPulse",
+    "data": [6,0,0,0,0,0],
+    "upgraded_data": [8,0,0,0,0,0]
+  },
+  {
+    "CardId": "Automation",
+    "data": [0,0,0,0,1,0],
+    "upgraded_data": [0,0,0,0,0,0]
+  },
+  {
+    "CardId": "Backflip",
+    "data": [0,0,5,0,1,2],
+    "upgraded_data": [0,0,8,0,1,2]
+  },
+  {
+    "CardId": "Backstab",
+    "data": [11,0,0,0,0,0],
+    "upgraded_data": [15,0,0,0,0,0]
+  },
+  {
+    "CardId": "BadLuck",
+    "data": [0,0,0,0,-1,0],
+    "upgraded_data": [0,0,0,0,-1,0]
+  },
+  {
+    "CardId": "BallLightning",
+    "data": [7,0,0,0,1,0],
+    "upgraded_data": [10,0,0,0,1,0]
+  },
+  {
+    "CardId": "BansheesCry",
+    "data": [33,0,0,0,9,0],
+    "upgraded_data": [33,0,0,0,7,0]
+  },
+  {
+    "CardId": "Barrage",
+    "data": [5,0,0,0,1,0],
+    "upgraded_data": [7,0,0,0,1,0]
+  },
+  {
+    "CardId": "Barricade",
+    "data": [0,0,0,0,3,0],
+    "upgraded_data": [0,0,0,0,2,0]
+  },
+  {
+    "CardId": "Bash",
+    "data": [8,2,0,0,2,0],
+    "upgraded_data": [10,3,0,0,2,0]
+  },
+  {
+    "CardId": "BattleTrance",
+    "data": [0,0,0,0,0,3],
+    "upgraded_data": [0,0,0,0,0,4]
+  },
+  {
+    "CardId": "BeaconOfHope",
+    "data": [0,0,0,0,1,0],
+    "upgraded_data": [0,0,0,0,1,0]
+  },
+  {
+    "CardId": "BeamCell",
+    "data": [3,1,0,0,0,0],
+    "upgraded_data": [4,2,0,0,0,0]
+  },
+  {
+    "CardId": "BeatDown",
+    "data": [0,0,0,0,3,3],
+    "upgraded_data": [0,0,0,0,3,4]
+  },
+  {
+    "CardId": "BeatIntoShape",
+    "data": [5,0,0,0,1,0],
+    "upgraded_data": [7,0,0,0,1,0]
+  },
+  {
+    "CardId": "Beckon",
+    "data": [0,0,0,0,1,0],
+    "upgraded_data": [0,0,0,0,1,0]
+  },
+  {
+    "CardId": "Begone",
+    "data": [0,0,0,0,1,0],
+    "upgraded_data": [0,0,0,0,1,0]
+  },
+  {
+    "CardId": "BelieveInYou",
+    "data": [0,0,0,0,0,0],
+    "upgraded_data": [0,0,0,0,0,0]
+  },
+  {
+    "CardId": "BiasedCognition",
+    "data": [0,0,0,0,1,0],
+    "upgraded_data": [0,0,0,0,1,0]
+  },
+  {
+    "CardId": "BigBang",
+    "data": [0,0,0,0,0,1],
+    "upgraded_data": [0,0,0,0,0,1]
+  },
+  {
+    "CardId": "BlackHole",
+    "data": [0,0,0,0,1,0],
+    "upgraded_data": [0,0,0,0,1,0]
+  },
+  {
+    "CardId": "BladeDance",
+    "data": [0,0,0,0,1,3],
+    "upgraded_data": [0,0,0,0,1,4]
+  },
+  {
+    "CardId": "BladeOfInk",
+    "data": [0,0,0,0,1,2],
+    "upgraded_data": [0,0,0,0,1,3]
+  },
+  {
+    "CardId": "BlightStrike",
+    "data": [8,0,0,0,1,0],
+    "upgraded_data": [10,0,0,0,1,0]
+  },
+  {
+    "CardId": "BloodWall",
+    "data": [0,0,16,0,2,0],
+    "upgraded_data": [0,0,20,0,2,0]
+  },
+  {
+    "CardId": "Bloodletting",
+    "data": [0,0,0,0,0,0],
+    "upgraded_data": [0,0,0,0,0,0]
+  },
+  {
+    "CardId": "Bludgeon",
+    "data": [32,0,0,0,3,0],
+    "upgraded_data": [42,0,0,0,3,0]
+  },
+  {
+    "CardId": "Blur",
+    "data": [0,0,5,0,1,0],
+    "upgraded_data": [0,0,8,0,1,0]
+  },
+  {
+    "CardId": "BodySlam",
+    "data": [1,0,0,0,1,0],
+    "upgraded_data": [1,0,0,0,0,0]
+  },
+  {
+    "CardId": "Bodyguard",
+    "data": [0,0,0,0,1,0],
+    "upgraded_data": [0,0,0,0,1,0]
+  },
+  {
+    "CardId": "Bolas",
+    "data": [3,0,0,0,0,0],
+    "upgraded_data": [4,0,0,0,0,0]
+  },
+  {
+    "CardId": "Bombardment",
+    "data": [18,0,0,0,3,0],
+    "upgraded_data": [24,0,0,0,3,0]
+  },
+  {
+    "CardId": "BoneShards",
+    "data": [9,0,9,0,1,0],
+    "upgraded_data": [12,0,12,0,1,0]
+  },
+  {
+    "CardId": "BoostAway",
+    "data": [0,0,6,0,0,0],
+    "upgraded_data": [0,0,9,0,0,0]
+  },
+  {
+    "CardId": "BootSequence",
+    "data": [0,0,10,0,0,0],
+    "upgraded_data": [0,0,13,0,0,0]
+  },
+  {
+    "CardId": "BorrowedTime",
+    "data": [0,0,0,0,1,0],
+    "upgraded_data": [0,0,0,0,1,0]
+  },
+  {
+    "CardId": "BouncingFlask",
+    "data": [0,0,0,0,2,0],
+    "upgraded_data": [0,0,0,0,2,0]
+  },
+  {
+    "CardId": "Brand",
+    "data": [0,0,0,0,0,0],
+    "upgraded_data": [0,0,0,0,0,0]
+  },
+  {
+    "CardId": "Break",
+    "data": [20,5,0,0,1,0],
+    "upgraded_data": [30,7,0,0,1,0]
+  },
+  {
+    "CardId": "Breakthrough",
+    "data": [9,0,0,0,1,0],
+    "upgraded_data": [13,0,0,0,1,0]
+  },
+  {
+    "CardId": "BrightestFlame",
+    "data": [0,0,0,0,0,2],
+    "upgraded_data": [0,0,0,0,0,3]
+  },
+  {
+    "CardId": "BubbleBubble",
+    "data": [0,0,0,0,1,0],
+    "upgraded_data": [0,0,0,0,1,0]
+  },
+  {
+    "CardId": "Buffer",
+    "data": [0,0,0,0,2,0],
+    "upgraded_data": [0,0,0,0,2,0]
+  },
+  {
+    "CardId": "BulkUp",
+    "data": [0,0,0,0,2,0],
+    "upgraded_data": [0,0,0,0,2,0]
+  },
+  {
+    "CardId": "BulletTime",
+    "data": [0,0,0,0,3,0],
+    "upgraded_data": [0,0,0,0,2,0]
+  },
+  {
+    "CardId": "Bully",
+    "data": [2,0,0,0,0,0],
+    "upgraded_data": [3,0,0,0,0,0]
+  },
+  {
+    "CardId": "Bulwark",
+    "data": [0,0,12,0,2,0],
+    "upgraded_data": [0,0,15,0,2,0]
+  },
+  {
+    "CardId": "BundleOfJoy",
+    "data": [0,0,0,0,1,3],
+    "upgraded_data": [0,0,0,0,1,4]
+  },
+  {
+    "CardId": "Burn",
+    "data": [2,0,0,0,-1,0],
+    "upgraded_data": [2,0,0,0,-1,0]
+  },
+  {
+    "CardId": "BurningPact",
+    "data": [0,0,0,0,1,2],
+    "upgraded_data": [0,0,0,0,1,3]
+  },
+  {
+    "CardId": "Burst",
+    "data": [0,0,0,0,1,0],
+    "upgraded_data": [0,0,0,0,1,0]
+  },
+  {
+    "CardId": "Bury",
+    "data": [52,0,0,0,4,0],
+    "upgraded_data": [63,0,0,0,4,0]
+  },
+  {
+    "CardId": "ByrdSwoop",
+    "data": [14,0,0,0,0,0],
+    "upgraded_data": [18,0,0,0,0,0]
+  },
+  {
+    "CardId": "ByrdonisEgg",
+    "data": [0,0,0,0,-1,0],
+    "upgraded_data": [0,0,0,0,-1,0]
+  },
+  {
+    "CardId": "Calamity",
+    "data": [0,0,0,0,3,0],
+    "upgraded_data": [0,0,0,0,2,0]
+  },
+  {
+    "CardId": "Calcify",
+    "data": [0,0,0,0,1,0],
+    "upgraded_data": [0,0,0,0,1,0]
+  },
+  {
+    "CardId": "CalculatedGamble",
+    "data": [0,0,0,0,0,0],
+    "upgraded_data": [0,0,0,0,0,0]
+  },
+  {
+    "CardId": "CallOfTheVoid",
+    "data": [0,0,0,0,1,1],
+    "upgraded_data": [0,0,0,0,1,1]
+  },
+  {
+    "CardId": "Caltrops",
+    "data": [0,0,0,0,1,0],
+    "upgraded_data": [0,0,0,0,1,0]
+  },
+  {
+    "CardId": "Capacitor",
+    "data": [0,0,0,0,1,0],
+    "upgraded_data": [0,0,0,0,1,0]
+  },
+  {
+    "CardId": "CaptureSpirit",
+    "data": [3,0,0,0,1,3],
+    "upgraded_data": [4,0,0,0,1,4]
+  },
+  {
+    "CardId": "Cascade",
+    "data": [0,0,0,0,-1,0],
+    "upgraded_data": [0,0,0,0,-1,0]
+  },
+  {
+    "CardId": "Catastrophe",
+    "data": [0,0,0,0,2,2],
+    "upgraded_data": [0,0,0,0,2,3]
+  },
+  {
+    "CardId": "CelestialMight",
+    "data": [18,0,0,0,2,0],
+    "upgraded_data": [24,0,0,0,2,0]
+  },
+  {
+    "CardId": "Chaos",
+    "data": [0,0,0,0,1,0],
+    "upgraded_data": [0,0,0,0,1,0]
+  },
+  {
+    "CardId": "Charge",
+    "data": [0,0,0,0,1,2],
+    "upgraded_data": [0,0,0,0,1,2]
+  },
+  {
+    "CardId": "ChargeBattery",
+    "data": [0,0,7,0,1,0],
+    "upgraded_data": [0,0,10,0,1,0]
+  },
+  {
+    "CardId": "ChildOfTheStars",
+    "data": [0,0,0,0,1,0],
+    "upgraded_data": [0,0,0,0,1,0]
+  },
+  {
+    "CardId": "Chill",
+    "data": [0,0,0,0,0,0],
+    "upgraded_data": [0,0,0,0,0,0]
+  },
+  {
+    "CardId": "Cinder",
+    "data": [18,0,0,0,2,0],
+    "upgraded_data": [24,0,0,0,2,0]
+  },
+  {
+    "CardId": "Clash",
+    "data": [14,0,0,0,0,0],
+    "upgraded_data": [18,0,0,0,0,0]
+  },
+  {
+    "CardId": "Claw",
+    "data": [3,0,0,0,0,0],
+    "upgraded_data": [4,0,0,0,0,0]
+  },
+  {
+    "CardId": "Cleanse",
+    "data": [0,0,0,0,1,0],
+    "upgraded_data": [0,0,0,0,1,0]
+  },
+  {
+    "CardId": "CloakAndDagger",
+    "data": [0,0,6,0,1,1],
+    "upgraded_data": [0,0,6,0,1,2]
+  },
+  {
+    "CardId": "CloakOfStars",
+    "data": [0,0,7,0,0,0],
+    "upgraded_data": [0,0,10,0,0,0]
+  },
+  {
+    "CardId": "Clumsy",
+    "data": [0,0,0,0,-1,0],
+    "upgraded_data": [0,0,0,0,-1,0]
+  },
+  {
+    "CardId": "ColdSnap",
+    "data": [6,0,0,0,1,0],
+    "upgraded_data": [9,0,0,0,1,0]
+  },
+  {
+    "CardId": "CollisionCourse",
+    "data": [11,0,0,0,0,0],
+    "upgraded_data": [15,0,0,0,0,0]
+  },
+  {
+    "CardId": "Colossus",
+    "data": [0,0,5,0,1,0],
+    "upgraded_data": [0,0,8,0,1,0]
+  },
+  {
+    "CardId": "Comet",
+    "data": [33,3,0,3,0,0],
+    "upgraded_data": [44,3,0,3,0,0]
+  },
+  {
+    "CardId": "Compact",
+    "data": [0,0,6,0,1,0],
+    "upgraded_data": [0,0,7,0,1,0]
+  },
+  {
+    "CardId": "CompileDriver",
+    "data": [7,0,0,0,1,0],
+    "upgraded_data": [10,0,0,0,1,0]
+  },
+  {
+    "CardId": "Conflagration",
+    "data": [8,0,0,0,1,0],
+    "upgraded_data": [10,0,0,0,1,0]
+  },
+  {
+    "CardId": "Conqueror",
+    "data": [0,0,0,0,1,0],
+    "upgraded_data": [0,0,0,0,1,0]
+  },
+  {
+    "CardId": "ConsumingShadow",
+    "data": [0,0,0,0,2,0],
+    "upgraded_data": [0,0,0,0,2,0]
+  },
+  {
+    "CardId": "Convergence",
+    "data": [0,0,0,0,1,0],
+    "upgraded_data": [0,0,0,0,1,0]
+  },
+  {
+    "CardId": "Coolant",
+    "data": [0,0,0,0,1,0],
+    "upgraded_data": [0,0,0,0,1,0]
+  },
+  {
+    "CardId": "Coolheaded",
+    "data": [0,0,0,0,1,1],
+    "upgraded_data": [0,0,0,0,1,2]
+  },
+  {
+    "CardId": "Coordinate",
+    "data": [0,0,0,0,1,0],
+    "upgraded_data": [0,0,0,0,1,0]
+  },
+  {
+    "CardId": "CorrosiveWave",
+    "data": [0,0,0,0,1,0],
+    "upgraded_data": [0,0,0,0,1,0]
+  },
+  {
+    "CardId": "Corruption",
+    "data": [0,0,0,0,3,0],
+    "upgraded_data": [0,0,0,0,2,0]
+  },
+  {
+    "CardId": "CosmicIndifference",
+    "data": [0,0,6,0,1,0],
+    "upgraded_data": [0,0,9,0,1,0]
+  },
+  {
+    "CardId": "Countdown",
+    "data": [0,0,0,0,1,0],
+    "upgraded_data": [0,0,0,0,1,0]
+  },
+  {
+    "CardId": "CrashLanding",
+    "data": [21,0,0,0,1,0],
+    "upgraded_data": [26,0,0,0,1,0]
+  },
+  {
+    "CardId": "CreativeAi",
+    "data": [0,0,0,0,3,0],
+    "upgraded_data": [0,0,0,0,2,0]
+  },
+  {
+    "CardId": "CrescentSpear",
+    "data": [2,0,0,0,1,0],
+    "upgraded_data": [3,0,0,0,1,0]
+  },
+  {
+    "CardId": "CrimsonMantle",
+    "data": [0,0,0,0,1,0],
+    "upgraded_data": [0,0,0,0,1,0]
+  },
+  {
+    "CardId": "Cruelty",
+    "data": [0,0,0,0,1,0],
+    "upgraded_data": [0,0,0,0,1,0]
+  },
+  {
+    "CardId": "CrushUnder",
+    "data": [7,0,0,0,1,0],
+    "upgraded_data": [8,0,0,0,1,0]
+  },
+  {
+    "CardId": "CurseOfTheBell",
+    "data": [0,0,0,0,-1,0],
+    "upgraded_data": [0,0,0,0,-1,0]
+  },
+  {
+    "CardId": "DaggerSpray",
+    "data": [4,0,0,0,1,0],
+    "upgraded_data": [6,0,0,0,1,0]
+  },
+  {
+    "CardId": "DaggerThrow",
+    "data": [9,0,0,0,1,0],
+    "upgraded_data": [12,0,0,0,1,0]
+  },
+  {
+    "CardId": "DanseMacabre",
+    "data": [0,0,0,0,1,0],
+    "upgraded_data": [0,0,0,0,1,0]
+  },
+  {
+    "CardId": "DarkEmbrace",
+    "data": [0,0,0,0,2,0],
+    "upgraded_data": [0,0,0,0,1,0]
+  },
+  {
+    "CardId": "DarkShackles",
+    "data": [0,0,0,0,0,0],
+    "upgraded_data": [0,0,0,0,0,0]
+  },
+  {
+    "CardId": "Darkness",
+    "data": [0,0,0,0,1,0],
+    "upgraded_data": [0,0,0,0,1,0]
+  },
+  {
+    "CardId": "Dash",
+    "data": [10,0,10,0,2,0],
+    "upgraded_data": [13,0,13,0,2,0]
+  },
+  {
+    "CardId": "Dazed",
+    "data": [0,0,0,0,-1,0],
+    "upgraded_data": [0,0,0,0,-1,0]
+  },
+  {
+    "CardId": "DeadlyPoison",
+    "data": [0,0,0,0,1,0],
+    "upgraded_data": [0,0,0,0,1,0]
+  },
+  {
+    "CardId": "DeathMarch",
+    "data": [4,0,0,0,1,0],
+    "upgraded_data": [6,0,0,0,1,0]
+  },
+  {
+    "CardId": "Deathbringer",
+    "data": [0,0,0,1,2,0],
+    "upgraded_data": [0,0,0,1,2,0]
+  },
+  {
+    "CardId": "DeathsDoor",
+    "data": [0,0,6,0,1,0],
+    "upgraded_data": [0,0,7,0,1,0]
+  },
+  {
+    "CardId": "Debilitate",
+    "data": [10,0,0,0,1,0],
+    "upgraded_data": [12,0,0,0,1,0]
+  },
+  {
+    "CardId": "Debris",
+    "data": [0,0,0,0,1,0],
+    "upgraded_data": [0,0,0,0,1,0]
+  },
+  {
+    "CardId": "Debt",
+    "data": [0,0,0,0,-1,0],
+    "upgraded_data": [0,0,0,0,-1,0]
+  },
+  {
+    "CardId": "Decay",
+    "data": [2,0,0,0,-1,0],
+    "upgraded_data": [2,0,0,0,-1,0]
+  },
+  {
+    "CardId": "DecisionsDecisions",
+    "data": [0,0,0,0,0,3],
+    "upgraded_data": [0,0,0,0,0,5]
+  },
+  {
+    "CardId": "DefendDefect",
+    "data": [0,0,5,0,1,0],
+    "upgraded_data": [0,0,8,0,1,0]
+  },
+  {
+    "CardId": "DefendIronclad",
+    "data": [0,0,5,0,1,0],
+    "upgraded_data": [0,0,8,0,1,0]
+  },
+  {
+    "CardId": "DefendNecrobinder",
+    "data": [0,0,5,0,1,0],
+    "upgraded_data": [0,0,8,0,1,0]
+  },
+  {
+    "CardId": "DefendRegent",
+    "data": [0,0,5,0,1,0],
+    "upgraded_data": [0,0,8,0,1,0]
+  },
+  {
+    "CardId": "DefendSilent",
+    "data": [0,0,5,0,1,0],
+    "upgraded_data": [0,0,8,0,1,0]
+  },
+  {
+    "CardId": "Defile",
+    "data": [13,0,0,0,1,0],
+    "upgraded_data": [17,0,0,0,1,0]
+  },
+  {
+    "CardId": "Deflect",
+    "data": [0,0,4,0,0,0],
+    "upgraded_data": [0,0,7,0,0,0]
+  },
+  {
+    "CardId": "Defragment",
+    "data": [0,0,0,0,1,0],
+    "upgraded_data": [0,0,0,0,1,0]
+  },
+  {
+    "CardId": "Defy",
+    "data": [0,0,6,1,1,0],
+    "upgraded_data": [0,0,9,1,1,0]
+  },
+  {
+    "CardId": "Delay",
+    "data": [0,0,11,0,2,0],
+    "upgraded_data": [0,0,13,0,2,0]
+  },
+  {
+    "CardId": "Demesne",
+    "data": [0,0,0,0,3,1],
+    "upgraded_data": [0,0,0,0,2,1]
+  },
+  {
+    "CardId": "DemonForm",
+    "data": [0,0,0,0,3,0],
+    "upgraded_data": [0,0,0,0,3,0]
+  },
+  {
+    "CardId": "DemonicShield",
+    "data": [0,0,0,0,0,0],
+    "upgraded_data": [0,0,0,0,0,0]
+  },
+  {
+    "CardId": "DeprecatedCard",
+    "data": [0,0,0,0,0,0],
+    "upgraded_data": [0,0,0,0,0,0]
+  },
+  {
+    "CardId": "Devastate",
+    "data": [30,0,0,0,1,0],
+    "upgraded_data": [40,0,0,0,1,0]
+  },
+  {
+    "CardId": "DevourLife",
+    "data": [0,0,0,0,1,0],
+    "upgraded_data": [0,0,0,0,1,0]
+  },
+  {
+    "CardId": "Dirge",
+    "data": [0,0,0,0,0,0],
+    "upgraded_data": [0,0,0,0,0,0]
+  },
+  {
+    "CardId": "Discovery",
+    "data": [0,0,0,0,1,0],
+    "upgraded_data": [0,0,0,0,1,0]
+  },
+  {
+    "CardId": "Disintegration",
+    "data": [0,0,0,0,-1,0],
+    "upgraded_data": [0,0,0,0,-1,0]
+  },
+  {
+    "CardId": "Dismantle",
+    "data": [8,0,0,0,1,0],
+    "upgraded_data": [10,0,0,0,1,0]
+  },
+  {
+    "CardId": "Distraction",
+    "data": [0,0,0,0,1,0],
+    "upgraded_data": [0,0,0,0,0,0]
+  },
+  {
+    "CardId": "DodgeAndRoll",
+    "data": [0,0,4,0,1,0],
+    "upgraded_data": [0,0,6,0,1,0]
+  },
+  {
+    "CardId": "Dominate",
+    "data": [0,1,0,0,1,0],
+    "upgraded_data": [0,1,0,0,1,0]
+  },
+  {
+    "CardId": "DoubleEnergy",
+    "data": [0,0,0,0,1,0],
+    "upgraded_data": [0,0,0,0,0,0]
+  },
+  {
+    "CardId": "Doubt",
+    "data": [0,0,0,1,-1,0],
+    "upgraded_data": [0,0,0,1,-1,0]
+  },
+  {
+    "CardId": "DrainPower",
+    "data": [10,0,0,0,1,2],
+    "upgraded_data": [12,0,0,0,1,3]
+  },
+  {
+    "CardId": "DramaticEntrance",
+    "data": [11,0,0,0,0,0],
+    "upgraded_data": [15,0,0,0,0,0]
+  },
+  {
+    "CardId": "Dredge",
+    "data": [0,0,0,0,1,3],
+    "upgraded_data": [0,0,0,0,1,3]
+  },
+  {
+    "CardId": "DrumOfBattle",
+    "data": [0,0,0,0,1,2],
+    "upgraded_data": [0,0,0,0,1,2]
+  },
+  {
+    "CardId": "DualWield",
+    "data": [0,0,0,0,1,1],
+    "upgraded_data": [0,0,0,0,1,2]
+  },
+  {
+    "CardId": "Dualcast",
+    "data": [0,0,0,0,1,0],
+    "upgraded_data": [0,0,0,0,0,0]
+  },
+  {
+    "CardId": "DyingStar",
+    "data": [9,0,0,0,1,0],
+    "upgraded_data": [11,0,0,0,1,0]
+  },
+  {
+    "CardId": "EchoForm",
+    "data": [0,0,0,0,3,0],
+    "upgraded_data": [0,0,0,0,3,0]
+  },
+  {
+    "CardId": "EchoingSlash",
+    "data": [10,0,0,0,1,0],
+    "upgraded_data": [13,0,0,0,1,0]
+  },
+  {
+    "CardId": "Eidolon",
+    "data": [0,0,0,0,2,0],
+    "upgraded_data": [0,0,0,0,1,0]
+  },
+  {
+    "CardId": "EndOfDays",
+    "data": [0,0,0,0,3,0],
+    "upgraded_data": [0,0,0,0,3,0]
+  },
+  {
+    "CardId": "EnergySurge",
+    "data": [0,0,0,0,1,0],
+    "upgraded_data": [0,0,0,0,1,0]
+  },
+  {
+    "CardId": "EnfeeblingTouch",
+    "data": [0,0,0,0,1,0],
+    "upgraded_data": [0,0,0,0,1,0]
+  },
+  {
+    "CardId": "Enlightenment",
+    "data": [0,0,0,0,0,0],
+    "upgraded_data": [0,0,0,0,0,0]
+  },
+  {
+    "CardId": "Enthralled",
+    "data": [0,0,0,0,2,0],
+    "upgraded_data": [0,0,0,0,2,0]
+  },
+  {
+    "CardId": "Entrench",
+    "data": [0,0,0,0,2,0],
+    "upgraded_data": [0,0,0,0,1,0]
+  },
+  {
+    "CardId": "Entropy",
+    "data": [0,0,0,0,1,1],
+    "upgraded_data": [0,0,0,0,1,1]
+  },
+  {
+    "CardId": "Envenom",
+    "data": [0,0,0,0,2,0],
+    "upgraded_data": [0,0,0,0,2,0]
+  },
+  {
+    "CardId": "Equilibrium",
+    "data": [0,0,13,0,2,0],
+    "upgraded_data": [0,0,16,0,2,0]
+  },
+  {
+    "CardId": "Eradicate",
+    "data": [11,0,0,0,0,0],
+    "upgraded_data": [14,0,0,0,0,0]
+  },
+  {
+    "CardId": "EscapePlan",
+    "data": [0,0,3,0,0,0],
+    "upgraded_data": [0,0,5,0,0,0]
+  },
+  {
+    "CardId": "EternalArmor",
+    "data": [0,0,0,0,3,0],
+    "upgraded_data": [0,0,0,0,3,0]
+  },
+  {
+    "CardId": "EvilEye",
+    "data": [0,0,8,0,1,0],
+    "upgraded_data": [0,0,11,0,1,0]
+  },
+  {
+    "CardId": "ExpectAFight",
+    "data": [0,0,0,0,2,0],
+    "upgraded_data": [0,0,0,0,1,0]
+  },
+  {
+    "CardId": "Expertise",
+    "data": [0,0,0,0,1,6],
+    "upgraded_data": [0,0,0,0,1,7]
+  },
+  {
+    "CardId": "Expose",
+    "data": [0,2,0,0,0,0],
+    "upgraded_data": [0,3,0,0,0,0]
+  },
+  {
+    "CardId": "Exterminate",
+    "data": [12,0,0,0,1,0],
+    "upgraded_data": [16,0,0,0,1,0]
+  },
+  {
+    "CardId": "FallingStar",
+    "data": [8,1,0,1,0,0],
+    "upgraded_data": [12,1,0,1,0,0]
+  },
+  {
+    "CardId": "FanOfKnives",
+    "data": [0,0,0,0,2,0],
+    "upgraded_data": [0,0,0,0,2,0]
+  },
+  {
+    "CardId": "Fasten",
+    "data": [0,0,0,0,1,0],
+    "upgraded_data": [0,0,0,0,1,0]
+  },
+  {
+    "CardId": "Fear",
+    "data": [7,1,0,0,1,0],
+    "upgraded_data": [8,2,0,0,1,0]
+  },
+  {
+    "CardId": "Feed",
+    "data": [10,0,0,0,1,0],
+    "upgraded_data": [12,0,0,0,1,0]
+  },
+  {
+    "CardId": "FeedingFrenzy",
+    "data": [0,0,0,0,0,0],
+    "upgraded_data": [0,0,0,0,0,0]
+  },
+  {
+    "CardId": "FeelNoPain",
+    "data": [0,0,0,0,1,0],
+    "upgraded_data": [0,0,0,0,1,0]
+  },
+  {
+    "CardId": "Feral",
+    "data": [0,0,0,0,2,0],
+    "upgraded_data": [0,0,0,0,1,0]
+  },
+  {
+    "CardId": "Fetch",
+    "data": [3,0,0,0,0,1],
+    "upgraded_data": [6,0,0,0,0,1]
+  },
+  {
+    "CardId": "FiendFire",
+    "data": [7,0,0,0,2,0],
+    "upgraded_data": [10,0,0,0,2,0]
+  },
+  {
+    "CardId": "FightMe",
+    "data": [10,0,0,0,2,0],
+    "upgraded_data": [12,0,0,0,2,0]
+  },
+  {
+    "CardId": "FightThrough",
+    "data": [0,0,13,0,1,0],
+    "upgraded_data": [0,0,17,0,1,0]
+  },
+  {
+    "CardId": "Finesse",
+    "data": [0,0,4,0,0,1],
+    "upgraded_data": [0,0,7,0,0,1]
+  },
+  {
+    "CardId": "Finisher",
+    "data": [6,0,0,0,1,0],
+    "upgraded_data": [8,0,0,0,1,0]
+  },
+  {
+    "CardId": "Fisticuffs",
+    "data": [7,0,0,0,1,0],
+    "upgraded_data": [9,0,0,0,1,0]
+  },
+  {
+    "CardId": "FlakCannon",
+    "data": [8,0,0,0,2,0],
+    "upgraded_data": [11,0,0,0,2,0]
+  },
+  {
+    "CardId": "FlameBarrier",
+    "data": [0,0,12,0,2,0],
+    "upgraded_data": [0,0,16,0,2,0]
+  },
+  {
+    "CardId": "Flanking",
+    "data": [0,0,0,0,2,0],
+    "upgraded_data": [0,0,0,0,1,0]
+  },
+  {
+    "CardId": "FlashOfSteel",
+    "data": [5,0,0,0,0,1],
+    "upgraded_data": [8,0,0,0,0,1]
+  },
+  {
+    "CardId": "Flatten",
+    "data": [12,0,0,0,2,0],
+    "upgraded_data": [16,0,0,0,2,0]
+  },
+  {
+    "CardId": "Flechettes",
+    "data": [5,0,0,0,1,0],
+    "upgraded_data": [7,0,0,0,1,0]
+  },
+  {
+    "CardId": "FlickFlack",
+    "data": [6,0,0,0,1,0],
+    "upgraded_data": [8,0,0,0,1,0]
+  },
+  {
+    "CardId": "FocusedStrike",
+    "data": [9,0,0,0,1,0],
+    "upgraded_data": [11,0,0,0,1,0]
+  },
+  {
+    "CardId": "Folly",
+    "data": [0,0,0,0,-1,0],
+    "upgraded_data": [0,0,0,0,-1,0]
+  },
+  {
+    "CardId": "Footwork",
+    "data": [0,0,0,0,1,0],
+    "upgraded_data": [0,0,0,0,1,0]
+  },
+  {
+    "CardId": "ForbiddenGrimoire",
+    "data": [0,0,0,0,2,0],
+    "upgraded_data": [0,0,0,0,1,0]
+  },
+  {
+    "CardId": "ForegoneConclusion",
+    "data": [0,0,0,0,1,2],
+    "upgraded_data": [0,0,0,0,1,3]
+  },
+  {
+    "CardId": "ForgottenRitual",
+    "data": [0,0,0,0,1,0],
+    "upgraded_data": [0,0,0,0,1,0]
+  },
+  {
+    "CardId": "FranticEscape",
+    "data": [0,0,0,0,1,0],
+    "upgraded_data": [0,0,0,0,1,0]
+  },
+  {
+    "CardId": "Friendship",
+    "data": [0,0,0,0,1,0],
+    "upgraded_data": [0,0,0,0,1,0]
+  },
+  {
+    "CardId": "Ftl",
+    "data": [5,0,0,0,0,1],
+    "upgraded_data": [6,0,0,0,0,1]
+  },
+  {
+    "CardId": "Fuel",
+    "data": [0,0,0,0,0,1],
+    "upgraded_data": [0,0,0,0,0,2]
+  },
+  {
+    "CardId": "Furnace",
+    "data": [0,0,0,0,1,0],
+    "upgraded_data": [0,0,0,0,1,0]
+  },
+  {
+    "CardId": "Fusion",
+    "data": [0,0,0,0,1,0],
+    "upgraded_data": [0,0,0,0,1,0]
+  },
+  {
+    "CardId": "GammaBlast",
+    "data": [13,2,0,2,0,0],
+    "upgraded_data": [18,2,0,2,0,0]
+  },
+  {
+    "CardId": "GangUp",
+    "data": [5,0,0,0,1,0],
+    "upgraded_data": [7,0,0,0,1,0]
+  },
+  {
+    "CardId": "GatherLight",
+    "data": [0,0,8,0,1,0],
+    "upgraded_data": [0,0,11,0,1,0]
+  },
+  {
+    "CardId": "Genesis",
+    "data": [0,0,0,0,2,0],
+    "upgraded_data": [0,0,0,0,2,0]
+  },
+  {
+    "CardId": "GeneticAlgorithm",
+    "data": [0,0,0,0,1,0],
+    "upgraded_data": [0,0,0,0,1,0]
+  },
+  {
+    "CardId": "GiantRock",
+    "data": [16,0,0,0,1,0],
+    "upgraded_data": [20,0,0,0,1,0]
+  },
+  {
+    "CardId": "Glacier",
+    "data": [0,0,6,0,2,0],
+    "upgraded_data": [0,0,9,0,2,0]
+  },
+  {
+    "CardId": "Glasswork",
+    "data": [0,0,5,0,1,0],
+    "upgraded_data": [0,0,8,0,1,0]
+  },
+  {
+    "CardId": "Glimmer",
+    "data": [0,0,0,0,1,3],
+    "upgraded_data": [0,0,0,0,1,4]
+  },
+  {
+    "CardId": "GlimpseBeyond",
+    "data": [0,0,0,0,1,3],
+    "upgraded_data": [0,0,0,0,1,4]
+  },
+  {
+    "CardId": "Glitterstream",
+    "data": [0,0,11,0,2,0],
+    "upgraded_data": [0,0,13,0,2,0]
+  },
+  {
+    "CardId": "Glow",
+    "data": [0,0,0,0,1,1],
+    "upgraded_data": [0,0,0,0,1,1]
+  },
+  {
+    "CardId": "GoForTheEyes",
+    "data": [3,0,0,1,0,0],
+    "upgraded_data": [4,0,0,2,0,0]
+  },
+  {
+    "CardId": "GoldAxe",
+    "data": [1,0,0,0,1,0],
+    "upgraded_data": [1,0,0,0,1,0]
+  },
+  {
+    "CardId": "GrandFinale",
+    "data": [60,0,0,0,0,0],
+    "upgraded_data": [75,0,0,0,0,0]
+  },
+  {
+    "CardId": "GraveWarden",
+    "data": [0,0,8,0,1,1],
+    "upgraded_data": [0,0,11,0,1,1]
+  },
+  {
+    "CardId": "Graveblast",
+    "data": [4,0,0,0,1,0],
+    "upgraded_data": [6,0,0,0,1,0]
+  },
+  {
+    "CardId": "Greed",
+    "data": [0,0,0,0,-1,0],
+    "upgraded_data": [0,0,0,0,-1,0]
+  },
+  {
+    "CardId": "Guards",
+    "data": [0,0,0,0,2,0],
+    "upgraded_data": [0,0,0,0,2,0]
+  },
+  {
+    "CardId": "GuidingStar",
+    "data": [12,0,0,0,1,2],
+    "upgraded_data": [13,0,0,0,1,3]
+  },
+  {
+    "CardId": "Guilty",
+    "data": [0,0,0,0,-1,0],
+    "upgraded_data": [0,0,0,0,-1,0]
+  },
+  {
+    "CardId": "GunkUp",
+    "data": [12,0,0,0,1,0],
+    "upgraded_data": [15,0,0,0,1,0]
+  },
+  {
+    "CardId": "Hailstorm",
+    "data": [0,0,0,0,1,0],
+    "upgraded_data": [0,0,0,0,1,0]
+  },
+  {
+    "CardId": "HammerTime",
+    "data": [0,0,0,0,2,0],
+    "upgraded_data": [0,0,0,0,1,0]
+  },
+  {
+    "CardId": "HandOfGreed",
+    "data": [20,0,0,0,2,0],
+    "upgraded_data": [25,0,0,0,2,0]
+  },
+  {
+    "CardId": "HandTrick",
+    "data": [0,0,7,0,1,0],
+    "upgraded_data": [0,0,10,0,1,0]
+  },
+  {
+    "CardId": "Hang",
+    "data": [10,0,0,0,1,0],
+    "upgraded_data": [13,0,0,0,1,0]
+  },
+  {
+    "CardId": "Haunt",
+    "data": [0,0,0,0,1,0],
+    "upgraded_data": [0,0,0,0,1,0]
+  },
+  {
+    "CardId": "Havoc",
+    "data": [0,0,0,0,1,0],
+    "upgraded_data": [0,0,0,0,0,0]
+  },
+  {
+    "CardId": "Haze",
+    "data": [0,0,0,0,3,0],
+    "upgraded_data": [0,0,0,0,3,0]
+  },
+  {
+    "CardId": "Headbutt",
+    "data": [9,0,0,0,1,0],
+    "upgraded_data": [12,0,0,0,1,0]
+  },
+  {
+    "CardId": "HeavenlyDrill",
+    "data": [8,0,0,0,0,0],
+    "upgraded_data": [10,0,0,0,0,0]
+  },
+  {
+    "CardId": "Hegemony",
+    "data": [15,0,0,0,2,0],
+    "upgraded_data": [18,0,0,0,2,0]
+  },
+  {
+    "CardId": "HeirloomHammer",
+    "data": [20,0,0,0,2,0],
+    "upgraded_data": [25,0,0,0,2,0]
+  },
+  {
+    "CardId": "HelixDrill",
+    "data": [3,0,0,0,0,0],
+    "upgraded_data": [5,0,0,0,0,0]
+  },
+  {
+    "CardId": "HelloWorld",
+    "data": [0,0,0,0,1,0],
+    "upgraded_data": [0,0,0,0,1,0]
+  },
+  {
+    "CardId": "Hellraiser",
+    "data": [0,0,0,0,2,0],
+    "upgraded_data": [0,0,0,0,1,0]
+  },
+  {
+    "CardId": "Hemokinesis",
+    "data": [15,0,0,0,1,0],
+    "upgraded_data": [20,0,0,0,1,0]
+  },
+  {
+    "CardId": "HiddenCache",
+    "data": [0,0,0,0,1,0],
+    "upgraded_data": [0,0,0,0,1,0]
+  },
+  {
+    "CardId": "HiddenDaggers",
+    "data": [0,0,0,0,0,2],
+    "upgraded_data": [0,0,0,0,0,2]
+  },
+  {
+    "CardId": "HiddenGem",
+    "data": [0,0,0,0,1,0],
+    "upgraded_data": [0,0,0,0,1,0]
+  },
+  {
+    "CardId": "HighFive",
+    "data": [11,2,0,0,2,0],
+    "upgraded_data": [13,3,0,0,2,0]
+  },
+  {
+    "CardId": "Hologram",
+    "data": [0,0,3,0,1,0],
+    "upgraded_data": [0,0,5,0,1,0]
+  },
+  {
+    "CardId": "Hotfix",
+    "data": [0,0,0,0,0,0],
+    "upgraded_data": [0,0,0,0,0,0]
+  },
+  {
+    "CardId": "HowlFromBeyond",
+    "data": [16,0,0,0,3,0],
+    "upgraded_data": [21,0,0,0,3,0]
+  },
+  {
+    "CardId": "HuddleUp",
+    "data": [0,0,0,0,1,2],
+    "upgraded_data": [0,0,0,0,1,3]
+  },
+  {
+    "CardId": "Hyperbeam",
+    "data": [28,0,0,0,2,0],
+    "upgraded_data": [36,0,0,0,2,0]
+  },
+  {
+    "CardId": "IAmInvincible",
+    "data": [0,0,10,0,1,0],
+    "upgraded_data": [0,0,13,0,1,0]
+  },
+  {
+    "CardId": "IceLance",
+    "data": [57,0,0,0,3,0],
+    "upgraded_data": [72,0,0,0,3,0]
+  },
+  {
+    "CardId": "Ignition",
+    "data": [0,0,0,0,1,0],
+    "upgraded_data": [0,0,0,0,1,0]
+  },
+  {
+    "CardId": "Impatience",
+    "data": [0,0,0,0,0,2],
+    "upgraded_data": [0,0,0,0,0,3]
+  },
+  {
+    "CardId": "Impervious",
+    "data": [0,0,30,0,2,0],
+    "upgraded_data": [0,0,40,0,2,0]
+  },
+  {
+    "CardId": "Infection",
+    "data": [3,0,0,0,-1,0],
+    "upgraded_data": [3,0,0,0,-1,0]
+  },
+  {
+    "CardId": "InfernalBlade",
+    "data": [0,0,0,0,1,0],
+    "upgraded_data": [0,0,0,0,0,0]
+  },
+  {
+    "CardId": "Inferno",
+    "data": [0,0,0,0,1,0],
+    "upgraded_data": [0,0,0,0,1,0]
+  },
+  {
+    "CardId": "InfiniteBlades",
+    "data": [0,0,0,0,1,0],
+    "upgraded_data": [0,0,0,0,1,0]
+  },
+  {
+    "CardId": "Inflame",
+    "data": [0,0,0,0,1,0],
+    "upgraded_data": [0,0,0,0,1,0]
+  },
+  {
+    "CardId": "Injury",
+    "data": [0,0,0,0,-1,0],
+    "upgraded_data": [0,0,0,0,-1,0]
+  },
+  {
+    "CardId": "Intercept",
+    "data": [0,0,9,0,1,0],
+    "upgraded_data": [0,0,13,0,1,0]
+  },
+  {
+    "CardId": "Invoke",
+    "data": [0,0,0,0,1,0],
+    "upgraded_data": [0,0,0,0,1,0]
+  },
+  {
+    "CardId": "IronWave",
+    "data": [5,0,5,0,1,0],
+    "upgraded_data": [7,0,7,0,1,0]
+  },
+  {
+    "CardId": "Iteration",
+    "data": [0,0,0,0,1,0],
+    "upgraded_data": [0,0,0,0,1,0]
+  },
+  {
+    "CardId": "JackOfAllTrades",
+    "data": [0,0,0,0,0,1],
+    "upgraded_data": [0,0,0,0,0,2]
+  },
+  {
+    "CardId": "Jackpot",
+    "data": [25,0,0,0,3,3],
+    "upgraded_data": [30,0,0,0,3,3]
+  },
+  {
+    "CardId": "Juggernaut",
+    "data": [0,0,0,0,2,0],
+    "upgraded_data": [0,0,0,0,2,0]
+  },
+  {
+    "CardId": "Juggling",
+    "data": [0,0,0,0,1,0],
+    "upgraded_data": [0,0,0,0,1,0]
+  },
+  {
+    "CardId": "KinglyKick",
+    "data": [27,0,0,0,4,0],
+    "upgraded_data": [35,0,0,0,4,0]
+  },
+  {
+    "CardId": "KinglyPunch",
+    "data": [8,0,0,0,1,0],
+    "upgraded_data": [10,0,0,0,1,0]
+  },
+  {
+    "CardId": "KnifeTrap",
+    "data": [0,0,0,0,2,0],
+    "upgraded_data": [0,0,0,0,2,0]
+  },
+  {
+    "CardId": "Knockdown",
+    "data": [10,0,0,0,3,0],
+    "upgraded_data": [14,0,0,0,3,0]
+  },
+  {
+    "CardId": "KnockoutBlow",
+    "data": [30,0,0,0,3,0],
+    "upgraded_data": [38,0,0,0,3,0]
+  },
+  {
+    "CardId": "KnowThyPlace",
+    "data": [0,1,0,1,0,0],
+    "upgraded_data": [0,1,0,1,0,0]
+  },
+  {
+    "CardId": "LanternKey",
+    "data": [0,0,0,0,-1,0],
+    "upgraded_data": [0,0,0,0,-1,0]
+  },
+  {
+    "CardId": "Largesse",
+    "data": [0,0,0,0,0,0],
+    "upgraded_data": [0,0,0,0,0,0]
+  },
+  {
+    "CardId": "LeadingStrike",
+    "data": [3,0,0,0,1,0],
+    "upgraded_data": [6,0,0,0,1,0]
+  },
+  {
+    "CardId": "Leap",
+    "data": [0,0,9,0,1,0],
+    "upgraded_data": [0,0,12,0,1,0]
+  },
+  {
+    "CardId": "LegSweep",
+    "data": [0,0,11,2,2,0],
+    "upgraded_data": [0,0,14,3,2,0]
+  },
+  {
+    "CardId": "LegionOfBone",
+    "data": [0,0,0,0,2,0],
+    "upgraded_data": [0,0,0,0,2,0]
+  },
+  {
+    "CardId": "Lethality",
+    "data": [0,0,0,0,1,0],
+    "upgraded_data": [0,0,0,0,1,0]
+  },
+  {
+    "CardId": "Lift",
+    "data": [0,0,11,0,1,0],
+    "upgraded_data": [0,0,16,0,1,0]
+  },
+  {
+    "CardId": "LightningRod",
+    "data": [0,0,4,0,1,0],
+    "upgraded_data": [0,0,7,0,1,0]
+  },
+  {
+    "CardId": "Loop",
+    "data": [0,0,0,0,1,0],
+    "upgraded_data": [0,0,0,0,1,0]
+  },
+  {
+    "CardId": "Luminesce",
+    "data": [0,0,0,0,0,0],
+    "upgraded_data": [0,0,0,0,0,0]
+  },
+  {
+    "CardId": "LunarBlast",
+    "data": [4,0,0,0,0,0],
+    "upgraded_data": [5,0,0,0,0,0]
+  },
+  {
+    "CardId": "MachineLearning",
+    "data": [0,0,0,0,1,1],
+    "upgraded_data": [0,0,0,0,1,1]
+  },
+  {
+    "CardId": "MadScience",
+    "data": [12,0,8,0,1,0],
+    "upgraded_data": [12,0,8,0,1,0]
+  },
+  {
+    "CardId": "MakeItSo",
+    "data": [6,0,0,0,0,3],
+    "upgraded_data": [9,0,0,0,0,3]
+  },
+  {
+    "CardId": "Malaise",
+    "data": [0,0,0,0,0,0],
+    "upgraded_data": [0,0,0,0,0,0]
+  },
+  {
+    "CardId": "Mangle",
+    "data": [15,0,0,0,3,0],
+    "upgraded_data": [20,0,0,0,3,0]
+  },
+  {
+    "CardId": "ManifestAuthority",
+    "data": [0,0,7,0,1,0],
+    "upgraded_data": [0,0,8,0,1,0]
+  },
+  {
+    "CardId": "MasterOfStrategy",
+    "data": [0,0,0,0,0,3],
+    "upgraded_data": [0,0,0,0,0,4]
+  },
+  {
+    "CardId": "MasterPlanner",
+    "data": [0,0,0,0,2,0],
+    "upgraded_data": [0,0,0,0,1,0]
+  },
+  {
+    "CardId": "Maul",
+    "data": [5,0,0,0,1,0],
+    "upgraded_data": [6,0,0,0,1,0]
+  },
+  {
+    "CardId": "Mayhem",
+    "data": [0,0,0,0,2,0],
+    "upgraded_data": [0,0,0,0,1,0]
+  },
+  {
+    "CardId": "Melancholy",
+    "data": [0,0,13,0,3,0],
+    "upgraded_data": [0,0,17,0,3,0]
+  },
+  {
+    "CardId": "MementoMori",
+    "data": [4,0,0,0,1,0],
+    "upgraded_data": [5,0,0,0,1,0]
+  },
+  {
+    "CardId": "Metamorphosis",
+    "data": [0,0,0,0,2,3],
+    "upgraded_data": [0,0,0,0,2,5]
+  },
+  {
+    "CardId": "MeteorShower",
+    "data": [14,2,0,2,0,0],
+    "upgraded_data": [21,2,0,2,0,0]
+  },
+  {
+    "CardId": "MeteorStrike",
+    "data": [24,0,0,0,5,0],
+    "upgraded_data": [30,0,0,0,5,0]
+  },
+  {
+    "CardId": "Mimic",
+    "data": [0,0,0,0,1,0],
+    "upgraded_data": [0,0,0,0,1,0]
+  },
+  {
+    "CardId": "MindBlast",
+    "data": [1,0,0,0,1,0],
+    "upgraded_data": [1,0,0,0,0,0]
+  },
+  {
+    "CardId": "MindRot",
+    "data": [0,0,0,0,-1,0],
+    "upgraded_data": [0,0,0,0,-1,0]
+  },
+  {
+    "CardId": "MinionDiveBomb",
+    "data": [13,0,0,0,0,0],
+    "upgraded_data": [16,0,0,0,0,0]
+  },
+  {
+    "CardId": "MinionSacrifice",
+    "data": [0,0,8,0,0,0],
+    "upgraded_data": [0,0,11,0,0,0]
+  },
+  {
+    "CardId": "MinionStrike",
+    "data": [6,0,0,0,0,1],
+    "upgraded_data": [9,0,0,0,0,1]
+  },
+  {
+    "CardId": "Mirage",
+    "data": [0,0,0,0,1,0],
+    "upgraded_data": [0,0,0,0,0,0]
+  },
+  {
+    "CardId": "Misery",
+    "data": [7,0,0,0,0,0],
+    "upgraded_data": [9,0,0,0,0,0]
+  },
+  {
+    "CardId": "Modded",
+    "data": [0,0,0,0,0,1],
+    "upgraded_data": [0,0,0,0,0,2]
+  },
+  {
+    "CardId": "MoltenFist",
+    "data": [10,0,0,0,1,0],
+    "upgraded_data": [14,0,0,0,1,0]
+  },
+  {
+    "CardId": "MomentumStrike",
+    "data": [10,0,0,0,1,0],
+    "upgraded_data": [13,0,0,0,1,0]
+  },
+  {
+    "CardId": "MonarchsGaze",
+    "data": [0,0,0,0,2,0],
+    "upgraded_data": [0,0,0,0,1,0]
+  },
+  {
+    "CardId": "Monologue",
+    "data": [0,0,0,0,0,0],
+    "upgraded_data": [0,0,0,0,0,0]
+  },
+  {
+    "CardId": "MultiCast",
+    "data": [0,0,0,0,0,0],
+    "upgraded_data": [0,0,0,0,0,0]
+  },
+  {
+    "CardId": "Murder",
+    "data": [1,0,0,0,3,0],
+    "upgraded_data": [1,0,0,0,2,0]
+  },
+  {
+    "CardId": "NecroMastery",
+    "data": [0,0,0,0,2,0],
+    "upgraded_data": [0,0,0,0,2,0]
+  },
+  {
+    "CardId": "NegativePulse",
+    "data": [0,0,5,0,1,0],
+    "upgraded_data": [0,0,6,0,1,0]
+  },
+  {
+    "CardId": "NeowsFury",
+    "data": [10,0,0,0,1,2],
+    "upgraded_data": [14,0,0,0,1,3]
+  },
+  {
+    "CardId": "Neurosurge",
+    "data": [0,0,0,0,0,2],
+    "upgraded_data": [0,0,0,0,0,2]
+  },
+  {
+    "CardId": "Neutralize",
+    "data": [3,0,0,1,0,0],
+    "upgraded_data": [4,0,0,2,0,0]
+  },
+  {
+    "CardId": "NeutronAegis",
+    "data": [0,0,0,0,1,0],
+    "upgraded_data": [0,0,0,0,1,0]
+  },
+  {
+    "CardId": "Nightmare",
+    "data": [0,0,0,0,3,0],
+    "upgraded_data": [0,0,0,0,2,0]
+  },
+  {
+    "CardId": "NoEscape",
+    "data": [0,0,0,0,1,0],
+    "upgraded_data": [0,0,0,0,1,0]
+  },
+  {
+    "CardId": "Normality",
+    "data": [0,0,0,0,-1,0],
+    "upgraded_data": [0,0,0,0,-1,0]
+  },
+  {
+    "CardId": "Nostalgia",
+    "data": [0,0,0,0,1,0],
+    "upgraded_data": [0,0,0,0,0,0]
+  },
+  {
+    "CardId": "NotYet",
+    "data": [0,0,0,0,2,0],
+    "upgraded_data": [0,0,0,0,2,0]
+  },
+  {
+    "CardId": "NoxiousFumes",
+    "data": [0,0,0,0,1,0],
+    "upgraded_data": [0,0,0,0,1,0]
+  },
+  {
+    "CardId": "Null",
+    "data": [10,0,0,2,2,0],
+    "upgraded_data": [13,0,0,3,2,0]
+  },
+  {
+    "CardId": "Oblivion",
+    "data": [0,0,0,0,0,0],
+    "upgraded_data": [0,0,0,0,0,0]
+  },
+  {
+    "CardId": "Offering",
+    "data": [0,0,0,0,0,3],
+    "upgraded_data": [0,0,0,0,0,5]
+  },
+  {
+    "CardId": "Omnislice",
+    "data": [8,0,0,0,0,0],
+    "upgraded_data": [11,0,0,0,0,0]
+  },
+  {
+    "CardId": "OneTwoPunch",
+    "data": [0,0,0,0,1,0],
+    "upgraded_data": [0,0,0,0,1,0]
+  },
+  {
+    "CardId": "Orbit",
+    "data": [0,0,0,0,2,0],
+    "upgraded_data": [0,0,0,0,1,0]
+  },
+  {
+    "CardId": "Outbreak",
+    "data": [0,0,0,0,1,0],
+    "upgraded_data": [0,0,0,0,1,0]
+  },
+  {
+    "CardId": "Outmaneuver",
+    "data": [0,0,0,0,1,0],
+    "upgraded_data": [0,0,0,0,1,0]
+  },
+  {
+    "CardId": "Overclock",
+    "data": [0,0,0,0,0,2],
+    "upgraded_data": [0,0,0,0,0,3]
+  },
+  {
+    "CardId": "PactsEnd",
+    "data": [17,0,0,0,0,3],
+    "upgraded_data": [23,0,0,0,0,3]
+  },
+  {
+    "CardId": "Pagestorm",
+    "data": [0,0,0,0,1,1],
+    "upgraded_data": [0,0,0,0,0,1]
+  },
+  {
+    "CardId": "PaleBlueDot",
+    "data": [0,0,0,0,1,1],
+    "upgraded_data": [0,0,0,0,1,2]
+  },
+  {
+    "CardId": "Panache",
+    "data": [0,0,0,0,0,0],
+    "upgraded_data": [0,0,0,0,0,0]
+  },
+  {
+    "CardId": "PanicButton",
+    "data": [0,0,30,0,0,0],
+    "upgraded_data": [0,0,40,0,0,0]
+  },
+  {
+    "CardId": "Parry",
+    "data": [0,0,0,0,1,0],
+    "upgraded_data": [0,0,0,0,1,0]
+  },
+  {
+    "CardId": "Parse",
+    "data": [0,0,0,0,1,3],
+    "upgraded_data": [0,0,0,0,1,4]
+  },
+  {
+    "CardId": "ParticleWall",
+    "data": [0,0,9,0,0,0],
+    "upgraded_data": [0,0,12,0,0,0]
+  },
+  {
+    "CardId": "Patter",
+    "data": [0,0,8,0,1,0],
+    "upgraded_data": [0,0,10,0,1,0]
+  },
+  {
+    "CardId": "Peck",
+    "data": [6,0,0,0,1,0],
+    "upgraded_data": [8,0,0,0,1,0]
+  },
+  {
+    "CardId": "PerfectedStrike",
+    "data": [2,0,0,0,2,0],
+    "upgraded_data": [3,0,0,0,2,0]
+  },
+  {
+    "CardId": "PhantomBlades",
+    "data": [0,0,0,0,1,0],
+    "upgraded_data": [0,0,0,0,1,0]
+  },
+  {
+    "CardId": "PhotonCut",
+    "data": [10,0,0,0,1,1],
+    "upgraded_data": [13,0,0,0,1,2]
+  },
+  {
+    "CardId": "PiercingWail",
+    "data": [0,0,0,0,1,0],
+    "upgraded_data": [0,0,0,0,1,0]
+  },
+  {
+    "CardId": "Pillage",
+    "data": [6,0,0,0,1,0],
+    "upgraded_data": [9,0,0,0,1,0]
+  },
+  {
+    "CardId": "PillarOfCreation",
+    "data": [0,0,3,0,1,0],
+    "upgraded_data": [0,0,4,0,1,0]
+  },
+  {
+    "CardId": "Pinpoint",
+    "data": [15,0,0,0,3,0],
+    "upgraded_data": [19,0,0,0,3,0]
+  },
+  {
+    "CardId": "PoisonedStab",
+    "data": [6,0,0,0,1,0],
+    "upgraded_data": [8,0,0,0,1,0]
+  },
+  {
+    "CardId": "Poke",
+    "data": [6,0,0,0,0,0],
+    "upgraded_data": [9,0,0,0,0,0]
+  },
+  {
+    "CardId": "PommelStrike",
+    "data": [9,0,0,0,1,1],
+    "upgraded_data": [10,0,0,0,1,2]
+  },
+  {
+    "CardId": "PoorSleep",
+    "data": [0,0,0,0,-1,0],
+    "upgraded_data": [0,0,0,0,-1,0]
+  },
+  {
+    "CardId": "Pounce",
+    "data": [14,0,0,0,2,0],
+    "upgraded_data": [20,0,0,0,2,0]
+  },
+  {
+    "CardId": "PreciseCut",
+    "data": [2,0,0,0,0,0],
+    "upgraded_data": [2,0,0,0,0,0]
+  },
+  {
+    "CardId": "Predator",
+    "data": [15,0,0,0,2,0],
+    "upgraded_data": [20,0,0,0,2,0]
+  },
+  {
+    "CardId": "PrepTime",
+    "data": [0,0,0,0,1,0],
+    "upgraded_data": [0,0,0,0,1,0]
+  },
+  {
+    "CardId": "Prepared",
+    "data": [0,0,0,0,0,1],
+    "upgraded_data": [0,0,0,0,0,2]
+  },
+  {
+    "CardId": "PrimalForce",
+    "data": [0,0,0,0,0,0],
+    "upgraded_data": [0,0,0,0,0,0]
+  },
+  {
+    "CardId": "Production",
+    "data": [0,0,0,0,0,0],
+    "upgraded_data": [0,0,0,0,0,0]
+  },
+  {
+    "CardId": "Prolong",
+    "data": [0,0,0,0,0,0],
+    "upgraded_data": [0,0,0,0,0,0]
+  },
+  {
+    "CardId": "Prophesize",
+    "data": [0,0,0,0,2,6],
+    "upgraded_data": [0,0,0,0,2,9]
+  },
+  {
+    "CardId": "Protector",
+    "data": [1,0,0,0,1,0],
+    "upgraded_data": [1,0,0,0,0,0]
+  },
+  {
+    "CardId": "Prowess",
+    "data": [0,0,0,0,1,0],
+    "upgraded_data": [0,0,0,0,1,0]
+  },
+  {
+    "CardId": "PullAggro",
+    "data": [0,0,7,0,2,0],
+    "upgraded_data": [0,0,9,0,2,0]
+  },
+  {
+    "CardId": "PullFromBelow",
+    "data": [5,0,0,0,1,0],
+    "upgraded_data": [7,0,0,0,1,0]
+  },
+  {
+    "CardId": "Purity",
+    "data": [0,0,0,0,0,3],
+    "upgraded_data": [0,0,0,0,0,5]
+  },
+  {
+    "CardId": "Putrefy",
+    "data": [0,2,0,2,1,0],
+    "upgraded_data": [0,3,0,3,1,0]
+  },
+  {
+    "CardId": "Pyre",
+    "data": [0,0,0,0,2,0],
+    "upgraded_data": [0,0,0,0,2,0]
+  },
+  {
+    "CardId": "Quadcast",
+    "data": [0,0,0,0,1,0],
+    "upgraded_data": [0,0,0,0,0,0]
+  },
+  {
+    "CardId": "Quasar",
+    "data": [0,0,0,0,0,0],
+    "upgraded_data": [0,0,0,0,0,0]
+  },
+  {
+    "CardId": "Radiate",
+    "data": [3,0,0,0,0,0],
+    "upgraded_data": [4,0,0,0,0,0]
+  },
+  {
+    "CardId": "Rage",
+    "data": [0,0,0,0,0,0],
+    "upgraded_data": [0,0,0,0,0,0]
+  },
+  {
+    "CardId": "Rainbow",
+    "data": [0,0,0,0,2,0],
+    "upgraded_data": [0,0,0,0,2,0]
+  },
+  {
+    "CardId": "Rally",
+    "data": [0,0,12,0,2,0],
+    "upgraded_data": [0,0,17,0,2,0]
+  },
+  {
+    "CardId": "Rampage",
+    "data": [9,0,0,0,1,0],
+    "upgraded_data": [9,0,0,0,1,0]
+  },
+  {
+    "CardId": "Rattle",
+    "data": [7,0,0,0,1,0],
+    "upgraded_data": [9,0,0,0,1,0]
+  },
+  {
+    "CardId": "Reanimate",
+    "data": [0,0,0,0,3,0],
+    "upgraded_data": [0,0,0,0,3,0]
+  },
+  {
+    "CardId": "Reap",
+    "data": [27,0,0,0,3,0],
+    "upgraded_data": [33,0,0,0,3,0]
+  },
+  {
+    "CardId": "ReaperForm",
+    "data": [0,0,0,0,3,0],
+    "upgraded_data": [0,0,0,0,3,0]
+  },
+  {
+    "CardId": "Reave",
+    "data": [9,0,0,0,1,1],
+    "upgraded_data": [11,0,0,0,1,1]
+  },
+  {
+    "CardId": "Reboot",
+    "data": [0,0,0,0,0,4],
+    "upgraded_data": [0,0,0,0,0,6]
+  },
+  {
+    "CardId": "Rebound",
+    "data": [9,0,0,0,1,0],
+    "upgraded_data": [12,0,0,0,1,0]
+  },
+  {
+    "CardId": "RefineBlade",
+    "data": [0,0,0,0,1,0],
+    "upgraded_data": [0,0,0,0,1,0]
+  },
+  {
+    "CardId": "Reflect",
+    "data": [0,0,15,0,1,0],
+    "upgraded_data": [0,0,20,0,1,0]
+  },
+  {
+    "CardId": "Reflex",
+    "data": [0,0,0,0,3,2],
+    "upgraded_data": [0,0,0,0,3,3]
+  },
+  {
+    "CardId": "Refract",
+    "data": [18,0,0,0,3,0],
+    "upgraded_data": [24,0,0,0,3,0]
+  },
+  {
+    "CardId": "Regret",
+    "data": [0,0,0,0,-1,0],
+    "upgraded_data": [0,0,0,0,-1,0]
+  },
+  {
+    "CardId": "Relax",
+    "data": [0,0,15,0,3,2],
+    "upgraded_data": [0,0,17,0,3,3]
+  },
+  {
+    "CardId": "Rend",
+    "data": [5,0,0,0,2,0],
+    "upgraded_data": [8,0,0,0,2,0]
+  },
+  {
+    "CardId": "Resonance",
+    "data": [0,0,0,0,1,0],
+    "upgraded_data": [0,0,0,0,1,0]
+  },
+  {
+    "CardId": "Restlessness",
+    "data": [0,0,0,0,0,2],
+    "upgraded_data": [0,0,0,0,0,3]
+  },
+  {
+    "CardId": "Ricochet",
+    "data": [12,0,0,0,2,0],
+    "upgraded_data": [15,0,0,0,2,0]
+  },
+  {
+    "CardId": "RightHandHand",
+    "data": [4,0,0,0,0,0],
+    "upgraded_data": [6,0,0,0,0,0]
+  },
+  {
+    "CardId": "RipAndTear",
+    "data": [7,0,0,0,1,0],
+    "upgraded_data": [9,0,0,0,1,0]
+  },
+  {
+    "CardId": "RocketPunch",
+    "data": [13,0,0,0,2,1],
+    "upgraded_data": [14,0,0,0,2,2]
+  },
+  {
+    "CardId": "RollingBoulder",
+    "data": [0,0,0,0,3,0],
+    "upgraded_data": [0,0,0,0,3,0]
+  },
+  {
+    "CardId": "RoyalGamble",
+    "data": [0,0,0,0,0,0],
+    "upgraded_data": [0,0,0,0,0,0]
+  },
+  {
+    "CardId": "Royalties",
+    "data": [0,0,0,0,1,0],
+    "upgraded_data": [0,0,0,0,1,0]
+  },
+  {
+    "CardId": "Rupture",
+    "data": [0,0,0,0,1,0],
+    "upgraded_data": [0,0,0,0,1,0]
+  },
+  {
+    "CardId": "Sacrifice",
+    "data": [0,0,0,0,1,0],
+    "upgraded_data": [0,0,0,0,0,0]
+  },
+  {
+    "CardId": "Salvo",
+    "data": [12,0,0,0,1,0],
+    "upgraded_data": [16,0,0,0,1,0]
+  },
+  {
+    "CardId": "Scare",
+    "data": [0,0,0,0,0,0],
+    "upgraded_data": [0,0,0,0,0,0]
+  },
+  {
+    "CardId": "Scavenge",
+    "data": [0,0,0,0,1,0],
+    "upgraded_data": [0,0,0,0,1,0]
+  },
+  {
+    "CardId": "Scourge",
+    "data": [0,0,0,0,1,1],
+    "upgraded_data": [0,0,0,0,1,2]
+  },
+  {
+    "CardId": "Scrape",
+    "data": [7,0,0,0,1,4],
+    "upgraded_data": [10,0,0,0,1,5]
+  },
+  {
+    "CardId": "Scrawl",
+    "data": [0,0,0,0,1,0],
+    "upgraded_data": [0,0,0,0,1,0]
+  },
+  {
+    "CardId": "SculptingStrike",
+    "data": [9,0,0,0,1,0],
+    "upgraded_data": [12,0,0,0,1,0]
+  },
+  {
+    "CardId": "Seance",
+    "data": [0,0,0,0,1,1],
+    "upgraded_data": [0,0,0,0,0,1]
+  },
+  {
+    "CardId": "SecondWind",
+    "data": [0,0,5,0,1,0],
+    "upgraded_data": [0,0,7,0,1,0]
+  },
+  {
+    "CardId": "SecretTechnique",
+    "data": [0,0,0,0,0,0],
+    "upgraded_data": [0,0,0,0,0,0]
+  },
+  {
+    "CardId": "SecretWeapon",
+    "data": [0,0,0,0,0,0],
+    "upgraded_data": [0,0,0,0,0,0]
+  },
+  {
+    "CardId": "SeekerStrike",
+    "data": [9,0,0,0,1,3],
+    "upgraded_data": [12,0,0,0,1,3]
+  },
+  {
+    "CardId": "SeekingEdge",
+    "data": [0,0,0,0,1,0],
+    "upgraded_data": [0,0,0,0,1,0]
+  },
+  {
+    "CardId": "SentryMode",
+    "data": [0,0,0,0,2,0],
+    "upgraded_data": [0,0,0,0,1,0]
+  },
+  {
+    "CardId": "SerpentForm",
+    "data": [0,0,0,0,3,0],
+    "upgraded_data": [0,0,0,0,3,0]
+  },
+  {
+    "CardId": "SetupStrike",
+    "data": [7,0,0,0,1,0],
+    "upgraded_data": [9,0,0,0,1,0]
+  },
+  {
+    "CardId": "SevenStars",
+    "data": [49,0,0,0,2,0],
+    "upgraded_data": [49,0,0,0,1,0]
+  },
+  {
+    "CardId": "Severance",
+    "data": [13,0,0,0,2,0],
+    "upgraded_data": [18,0,0,0,2,0]
+  },
+  {
+    "CardId": "ShadowShield",
+    "data": [0,0,11,0,2,0],
+    "upgraded_data": [0,0,15,0,2,0]
+  },
+  {
+    "CardId": "ShadowStep",
+    "data": [0,0,0,0,1,3],
+    "upgraded_data": [0,0,0,0,0,3]
+  },
+  {
+    "CardId": "Shadowmeld",
+    "data": [0,0,0,0,1,0],
+    "upgraded_data": [0,0,0,0,0,0]
+  },
+  {
+    "CardId": "Shame",
+    "data": [0,0,0,0,-1,0],
+    "upgraded_data": [0,0,0,0,-1,0]
+  },
+  {
+    "CardId": "SharedFate",
+    "data": [0,0,0,0,0,0],
+    "upgraded_data": [0,0,0,0,0,0]
+  },
+  {
+    "CardId": "Shatter",
+    "data": [7,0,0,0,1,0],
+    "upgraded_data": [11,0,0,0,1,0]
+  },
+  {
+    "CardId": "ShiningStrike",
+    "data": [8,0,0,0,1,0],
+    "upgraded_data": [11,0,0,0,1,0]
+  },
+  {
+    "CardId": "Shiv",
+    "data": [4,0,0,0,0,0],
+    "upgraded_data": [6,0,0,0,0,0]
+  },
+  {
+    "CardId": "Shockwave",
+    "data": [0,3,0,3,2,0],
+    "upgraded_data": [0,5,0,5,2,0]
+  },
+  {
+    "CardId": "Shroud",
+    "data": [0,0,2,0,1,0],
+    "upgraded_data": [0,0,3,0,1,0]
+  },
+  {
+    "CardId": "ShrugItOff",
+    "data": [0,0,8,0,1,1],
+    "upgraded_data": [0,0,11,0,1,1]
+  },
+  {
+    "CardId": "SicEm",
+    "data": [5,0,0,0,1,0],
+    "upgraded_data": [6,0,0,0,1,0]
+  },
+  {
+    "CardId": "SignalBoost",
+    "data": [0,0,0,0,1,0],
+    "upgraded_data": [0,0,0,0,0,0]
+  },
+  {
+    "CardId": "Skewer",
+    "data": [8,0,0,0,0,0],
+    "upgraded_data": [11,0,0,0,0,0]
+  },
+  {
+    "CardId": "Skim",
+    "data": [0,0,0,0,1,3],
+    "upgraded_data": [0,0,0,0,1,4]
+  },
+  {
+    "CardId": "SleightOfFlesh",
+    "data": [0,0,0,0,2,0],
+    "upgraded_data": [0,0,0,0,2,0]
+  },
+  {
+    "CardId": "Slice",
+    "data": [6,0,0,0,0,0],
+    "upgraded_data": [9,0,0,0,0,0]
+  },
+  {
+    "CardId": "Slimed",
+    "data": [0,0,0,0,1,1],
+    "upgraded_data": [0,0,0,0,1,1]
+  },
+  {
+    "CardId": "Sloth",
+    "data": [0,0,0,0,-1,0],
+    "upgraded_data": [0,0,0,0,-1,0]
+  },
+  {
+    "CardId": "Smokestack",
+    "data": [0,0,0,0,1,0],
+    "upgraded_data": [0,0,0,0,1,0]
+  },
+  {
+    "CardId": "Snakebite",
+    "data": [0,0,0,0,2,0],
+    "upgraded_data": [0,0,0,0,2,0]
+  },
+  {
+    "CardId": "Snap",
+    "data": [7,0,0,0,1,0],
+    "upgraded_data": [10,0,0,0,1,0]
+  },
+  {
+    "CardId": "Sneaky",
+    "data": [0,0,0,0,2,0],
+    "upgraded_data": [0,0,0,0,2,0]
+  },
+  {
+    "CardId": "SolarStrike",
+    "data": [9,0,0,0,1,0],
+    "upgraded_data": [10,0,0,0,1,0]
+  },
+  {
+    "CardId": "Soot",
+    "data": [0,0,0,0,-1,0],
+    "upgraded_data": [0,0,0,0,-1,0]
+  },
+  {
+    "CardId": "Soul",
+    "data": [0,0,0,0,0,2],
+    "upgraded_data": [0,0,0,0,0,3]
+  },
+  {
+    "CardId": "SoulStorm",
+    "data": [2,0,0,0,1,0],
+    "upgraded_data": [3,0,0,0,1,0]
+  },
+  {
+    "CardId": "SovereignBlade",
+    "data": [10,0,0,0,2,0],
+    "upgraded_data": [10,0,0,0,1,0]
+  },
+  {
+    "CardId": "Sow",
+    "data": [8,0,0,0,1,0],
+    "upgraded_data": [11,0,0,0,1,0]
+  },
+  {
+    "CardId": "SpectrumShift",
+    "data": [0,0,0,0,2,1],
+    "upgraded_data": [0,0,0,0,1,1]
+  },
+  {
+    "CardId": "Speedster",
+    "data": [0,0,0,0,2,0],
+    "upgraded_data": [0,0,0,0,2,0]
+  },
+  {
+    "CardId": "Spinner",
+    "data": [0,0,0,0,1,0],
+    "upgraded_data": [0,0,0,0,1,0]
+  },
+  {
+    "CardId": "SpiritOfAsh",
+    "data": [0,0,0,0,1,0],
+    "upgraded_data": [0,0,0,0,1,0]
+  },
+  {
+    "CardId": "Spite",
+    "data": [10,0,0,0,0,0],
+    "upgraded_data": [15,0,0,0,0,0]
+  },
+  {
+    "CardId": "Splash",
+    "data": [0,0,0,0,1,0],
+    "upgraded_data": [0,0,0,0,1,0]
+  },
+  {
+    "CardId": "SpoilsMap",
+    "data": [0,0,0,0,-1,0],
+    "upgraded_data": [0,0,0,0,-1,0]
+  },
+  {
+    "CardId": "SpoilsOfBattle",
+    "data": [0,0,0,0,1,2],
+    "upgraded_data": [0,0,0,0,1,2]
+  },
+  {
+    "CardId": "SporeMind",
+    "data": [0,0,0,0,1,0],
+    "upgraded_data": [0,0,0,0,1,0]
+  },
+  {
+    "CardId": "Spur",
+    "data": [0,0,0,0,1,0],
+    "upgraded_data": [0,0,0,0,1,0]
+  },
+  {
+    "CardId": "Squash",
+    "data": [10,2,0,0,1,0],
+    "upgraded_data": [12,3,0,0,1,0]
+  },
+  {
+    "CardId": "Squeeze",
+    "data": [5,0,0,0,3,0],
+    "upgraded_data": [6,0,0,0,3,0]
+  },
+  {
+    "CardId": "Stack",
+    "data": [0,0,0,0,1,0],
+    "upgraded_data": [0,0,0,0,1,0]
+  },
+  {
+    "CardId": "Stampede",
+    "data": [0,0,0,0,2,0],
+    "upgraded_data": [0,0,0,0,1,0]
+  },
+  {
+    "CardId": "Stardust",
+    "data": [5,0,0,0,0,0],
+    "upgraded_data": [7,0,0,0,0,0]
+  },
+  {
+    "CardId": "Stoke",
+    "data": [0,0,0,0,1,0],
+    "upgraded_data": [0,0,0,0,1,0]
+  },
+  {
+    "CardId": "Stomp",
+    "data": [12,0,0,0,3,0],
+    "upgraded_data": [15,0,0,0,3,0]
+  },
+  {
+    "CardId": "StoneArmor",
+    "data": [0,0,0,0,1,0],
+    "upgraded_data": [0,0,0,0,1,0]
+  },
+  {
+    "CardId": "Storm",
+    "data": [0,0,0,0,1,0],
+    "upgraded_data": [0,0,0,0,1,0]
+  },
+  {
+    "CardId": "StormOfSteel",
+    "data": [0,0,0,0,1,0],
+    "upgraded_data": [0,0,0,0,1,0]
+  },
+  {
+    "CardId": "Strangle",
+    "data": [8,0,0,0,1,0],
+    "upgraded_data": [10,0,0,0,1,0]
+  },
+  {
+    "CardId": "Stratagem",
+    "data": [0,0,0,0,1,0],
+    "upgraded_data": [0,0,0,0,0,0]
+  },
+  {
+    "CardId": "StrikeDefect",
+    "data": [6,0,0,0,1,0],
+    "upgraded_data": [9,0,0,0,1,0]
+  },
+  {
+    "CardId": "StrikeIronclad",
+    "data": [6,0,0,0,1,0],
+    "upgraded_data": [9,0,0,0,1,0]
+  },
+  {
+    "CardId": "StrikeNecrobinder",
+    "data": [6,0,0,0,1,0],
+    "upgraded_data": [9,0,0,0,1,0]
+  },
+  {
+    "CardId": "StrikeRegent",
+    "data": [6,0,0,0,1,0],
+    "upgraded_data": [9,0,0,0,1,0]
+  },
+  {
+    "CardId": "StrikeSilent",
+    "data": [6,0,0,0,1,0],
+    "upgraded_data": [9,0,0,0,1,0]
+  },
+  {
+    "CardId": "Subroutine",
+    "data": [0,0,0,0,1,0],
+    "upgraded_data": [0,0,0,0,0,0]
+  },
+  {
+    "CardId": "SuckerPunch",
+    "data": [8,0,0,1,1,0],
+    "upgraded_data": [10,0,0,2,1,0]
+  },
+  {
+    "CardId": "SummonForth",
+    "data": [0,0,0,0,1,0],
+    "upgraded_data": [0,0,0,0,1,0]
+  },
+  {
+    "CardId": "Sunder",
+    "data": [24,0,0,0,3,0],
+    "upgraded_data": [32,0,0,0,3,0]
+  },
+  {
+    "CardId": "Supercritical",
+    "data": [0,0,0,0,0,0],
+    "upgraded_data": [0,0,0,0,0,0]
+  },
+  {
+    "CardId": "Supermassive",
+    "data": [3,0,0,0,1,0],
+    "upgraded_data": [4,0,0,0,1,0]
+  },
+  {
+    "CardId": "Suppress",
+    "data": [11,0,0,3,0,0],
+    "upgraded_data": [17,0,0,5,0,0]
+  },
+  {
+    "CardId": "Survivor",
+    "data": [0,0,8,0,1,0],
+    "upgraded_data": [0,0,11,0,1,0]
+  },
+  {
+    "CardId": "SweepingBeam",
+    "data": [6,0,0,0,1,1],
+    "upgraded_data": [9,0,0,0,1,1]
+  },
+  {
+    "CardId": "SweepingGaze",
+    "data": [10,0,0,0,0,0],
+    "upgraded_data": [15,0,0,0,0,0]
+  },
+  {
+    "CardId": "SwordBoomerang",
+    "data": [9,0,0,0,1,0],
+    "upgraded_data": [12,0,0,0,1,0]
+  },
+  {
+    "CardId": "SwordSage",
+    "data": [0,0,0,0,2,0],
+    "upgraded_data": [0,0,0,0,1,0]
+  },
+  {
+    "CardId": "Synchronize",
+    "data": [0,0,0,0,1,0],
+    "upgraded_data": [0,0,0,0,1,0]
+  },
+  {
+    "CardId": "Synthesis",
+    "data": [14,0,0,0,2,0],
+    "upgraded_data": [20,0,0,0,2,0]
+  },
+  {
+    "CardId": "Tactician",
+    "data": [0,0,0,0,3,0],
+    "upgraded_data": [0,0,0,0,3,0]
+  },
+  {
+    "CardId": "TagTeam",
+    "data": [11,0,0,0,2,0],
+    "upgraded_data": [15,0,0,0,2,0]
+  },
+  {
+    "CardId": "Tank",
+    "data": [0,0,0,0,1,0],
+    "upgraded_data": [0,0,0,0,0,0]
+  },
+  {
+    "CardId": "Taunt",
+    "data": [0,1,7,0,1,0],
+    "upgraded_data": [0,2,8,0,1,0]
+  },
+  {
+    "CardId": "TearAsunder",
+    "data": [5,0,0,0,2,0],
+    "upgraded_data": [7,0,0,0,2,0]
+  },
+  {
+    "CardId": "Tempest",
+    "data": [0,0,0,0,0,0],
+    "upgraded_data": [0,0,0,0,0,0]
+  },
+  {
+    "CardId": "Terraforming",
+    "data": [0,0,0,0,1,0],
+    "upgraded_data": [0,0,0,0,1,0]
+  },
+  {
+    "CardId": "TeslaCoil",
+    "data": [3,0,0,0,0,0],
+    "upgraded_data": [4,0,0,0,0,0]
+  },
+  {
+    "CardId": "TheBomb",
+    "data": [0,0,0,0,2,0],
+    "upgraded_data": [0,0,0,0,2,0]
+  },
+  {
+    "CardId": "TheGambit",
+    "data": [0,0,50,0,0,0],
+    "upgraded_data": [0,0,75,0,0,0]
+  },
+  {
+    "CardId": "TheHunt",
+    "data": [10,0,0,0,1,0],
+    "upgraded_data": [15,0,0,0,1,0]
+  },
+  {
+    "CardId": "TheScythe",
+    "data": [0,0,0,0,2,0],
+    "upgraded_data": [0,0,0,0,2,0]
+  },
+  {
+    "CardId": "TheSealedThrone",
+    "data": [0,0,0,0,1,0],
+    "upgraded_data": [0,0,0,0,0,0]
+  },
+  {
+    "CardId": "TheSmith",
+    "data": [0,0,0,0,1,0],
+    "upgraded_data": [0,0,0,0,1,0]
+  },
+  {
+    "CardId": "ThinkingAhead",
+    "data": [0,0,0,0,0,2],
+    "upgraded_data": [0,0,0,0,0,2]
+  },
+  {
+    "CardId": "Thrash",
+    "data": [4,0,0,0,1,0],
+    "upgraded_data": [6,0,0,0,1,0]
+  },
+  {
+    "CardId": "ThrummingHatchet",
+    "data": [11,0,0,0,1,0],
+    "upgraded_data": [14,0,0,0,1,0]
+  },
+  {
+    "CardId": "Thunder",
+    "data": [0,0,0,0,1,0],
+    "upgraded_data": [0,0,0,0,1,0]
+  },
+  {
+    "CardId": "Thunderclap",
+    "data": [4,1,0,0,1,0],
+    "upgraded_data": [7,1,0,0,1,0]
+  },
+  {
+    "CardId": "TimesUp",
+    "data": [1,0,0,0,2,0],
+    "upgraded_data": [1,0,0,0,2,0]
+  },
+  {
+    "CardId": "ToolsOfTheTrade",
+    "data": [0,0,0,0,1,0],
+    "upgraded_data": [0,0,0,0,0,0]
+  },
+  {
+    "CardId": "ToricToughness",
+    "data": [0,0,5,0,2,0],
+    "upgraded_data": [0,0,7,0,2,0]
+  },
+  {
+    "CardId": "Toxic",
+    "data": [5,0,0,0,1,0],
+    "upgraded_data": [5,0,0,0,1,0]
+  },
+  {
+    "CardId": "Tracking",
+    "data": [0,0,0,0,2,0],
+    "upgraded_data": [0,0,0,0,1,0]
+  },
+  {
+    "CardId": "Transfigure",
+    "data": [0,0,0,0,1,0],
+    "upgraded_data": [0,0,0,0,1,0]
+  },
+  {
+    "CardId": "TrashToTreasure",
+    "data": [0,0,0,0,1,0],
+    "upgraded_data": [0,0,0,0,1,0]
+  },
+  {
+    "CardId": "Tremble",
+    "data": [0,3,0,0,1,0],
+    "upgraded_data": [0,4,0,0,1,0]
+  },
+  {
+    "CardId": "TrueGrit",
+    "data": [0,0,7,0,1,0],
+    "upgraded_data": [0,0,9,0,1,0]
+  },
+  {
+    "CardId": "Turbo",
+    "data": [0,0,0,0,0,0],
+    "upgraded_data": [0,0,0,0,0,0]
+  },
+  {
+    "CardId": "TwinStrike",
+    "data": [5,0,0,0,1,0],
+    "upgraded_data": [7,0,0,0,1,0]
+  },
+  {
+    "CardId": "Tyranny",
+    "data": [0,0,0,0,1,0],
+    "upgraded_data": [0,0,0,0,1,0]
+  },
+  {
+    "CardId": "UltimateDefend",
+    "data": [0,0,11,0,1,0],
+    "upgraded_data": [0,0,15,0,1,0]
+  },
+  {
+    "CardId": "UltimateStrike",
+    "data": [14,0,0,0,1,0],
+    "upgraded_data": [20,0,0,0,1,0]
+  },
+  {
+    "CardId": "Undeath",
+    "data": [0,0,7,0,0,0],
+    "upgraded_data": [0,0,9,0,0,0]
+  },
+  {
+    "CardId": "Unleash",
+    "data": [1,0,0,0,1,0],
+    "upgraded_data": [1,0,0,0,1,0]
+  },
+  {
+    "CardId": "Unmovable",
+    "data": [0,0,0,0,2,0],
+    "upgraded_data": [0,0,0,0,1,0]
+  },
+  {
+    "CardId": "Unrelenting",
+    "data": [14,0,0,0,2,0],
+    "upgraded_data": [20,0,0,0,2,0]
+  },
+  {
+    "CardId": "Untouchable",
+    "data": [0,0,6,0,2,0],
+    "upgraded_data": [0,0,9,0,2,0]
+  },
+  {
+    "CardId": "UpMySleeve",
+    "data": [0,0,0,0,2,3],
+    "upgraded_data": [0,0,0,0,2,4]
+  },
+  {
+    "CardId": "Uppercut",
+    "data": [13,1,0,1,2,0],
+    "upgraded_data": [13,2,0,2,2,0]
+  },
+  {
+    "CardId": "Uproar",
+    "data": [6,0,0,0,2,0],
+    "upgraded_data": [8,0,0,0,2,0]
+  },
+  {
+    "CardId": "Veilpiercer",
+    "data": [10,0,0,0,1,0],
+    "upgraded_data": [13,0,0,0,1,0]
+  },
+  {
+    "CardId": "Venerate",
+    "data": [0,0,0,0,1,0],
+    "upgraded_data": [0,0,0,0,1,0]
+  },
+  {
+    "CardId": "Vicious",
+    "data": [0,0,0,0,1,1],
+    "upgraded_data": [0,0,0,0,1,2]
+  },
+  {
+    "CardId": "Void",
+    "data": [0,0,0,0,-1,0],
+    "upgraded_data": [0,0,0,0,-1,0]
+  },
+  {
+    "CardId": "VoidForm",
+    "data": [0,0,0,0,3,0],
+    "upgraded_data": [0,0,0,0,3,0]
+  },
+  {
+    "CardId": "Volley",
+    "data": [10,0,0,0,0,0],
+    "upgraded_data": [14,0,0,0,0,0]
+  },
+  {
+    "CardId": "Voltaic",
+    "data": [0,0,0,0,3,0],
+    "upgraded_data": [0,0,0,0,3,0]
+  },
+  {
+    "CardId": "WasteAway",
+    "data": [0,0,0,0,-1,0],
+    "upgraded_data": [0,0,0,0,-1,0]
+  },
+  {
+    "CardId": "WellLaidPlans",
+    "data": [0,0,0,0,1,0],
+    "upgraded_data": [0,0,0,0,1,0]
+  },
+  {
+    "CardId": "Whirlwind",
+    "data": [5,0,0,0,0,0],
+    "upgraded_data": [8,0,0,0,0,0]
+  },
+  {
+    "CardId": "Whistle",
+    "data": [33,0,0,0,3,0],
+    "upgraded_data": [44,0,0,0,3,0]
+  },
+  {
+    "CardId": "WhiteNoise",
+    "data": [0,0,0,0,1,0],
+    "upgraded_data": [0,0,0,0,0,0]
+  },
+  {
+    "CardId": "Wish",
+    "data": [0,0,0,0,0,0],
+    "upgraded_data": [0,0,0,0,0,0]
+  },
+  {
+    "CardId": "Wisp",
+    "data": [0,0,0,0,0,0],
+    "upgraded_data": [0,0,0,0,0,0]
+  },
+  {
+    "CardId": "Wither",
+    "data": [3,0,0,0,-1,0],
+    "upgraded_data": [3,0,0,0,-1,0]
+  },
+  {
+    "CardId": "Wound",
+    "data": [0,0,0,0,-1,0],
+    "upgraded_data": [0,0,0,0,-1,0]
+  },
+  {
+    "CardId": "WraithForm",
+    "data": [0,0,0,0,3,0],
+    "upgraded_data": [0,0,0,0,3,0]
+  },
+  {
+    "CardId": "Writhe",
+    "data": [0,0,0,0,-1,0],
+    "upgraded_data": [0,0,0,0,-1,0]
+  },
+  {
+    "CardId": "WroughtInWar",
+    "data": [7,0,0,0,1,0],
+    "upgraded_data": [9,0,0,0,1,0]
+  },
+  {
+    "CardId": "Zap",
+    "data": [0,0,0,0,1,0],
+    "upgraded_data": [0,0,0,0,0,0]
+  }
+]
